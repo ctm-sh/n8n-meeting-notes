@@ -1,3 +1,5 @@
+<img width="1566" height="520" alt="image" src="https://github.com/user-attachments/assets/0e82108a-badf-4013-9410-cb3b06c83a88" />
+
 # n8n Automation Workflows
 
 ## 회의록 자동화 파이프라인
